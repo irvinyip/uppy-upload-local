@@ -1,0 +1,7 @@
+services:
+  uppy_simple_upload:
+    build: .
+    ports:
+      - "4000:3000"
+    volumes:
+      - ./uploads:/app/uploads
